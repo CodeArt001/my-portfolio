@@ -6,6 +6,13 @@ import { ExternalLink } from "lucide-react";
 const Projects = () => {
   const portolio = [
     {
+      id: 5,
+      Title: "Solemora",
+      description: "An Ecommerce Website",
+      Link: "https://solemora.vercel.app/",
+      image: "/image/solemora.png",
+    },
+    {
       id: 1,
       Title: "Rubies-Technology",
       description: "A Tech School Foundation Website",
@@ -34,13 +41,13 @@ const Projects = () => {
       Link: "https://panta-interior.vercel.app/",
       image: "/image/panto.png",
     },
-    {
-      id: 5,
-      Title: "Appointment",
-      description: "An Appointment Booking Application",
-      Link: "https://appointment-wh8y.vercel.app/",
-      image: "/image/appointment.png",
-    },
+    // {
+    //   id: 5,
+    //   Title: "Solemora",
+    //   description: "An Ecommerce Website",
+    //   Link: "https://solemora.vercel.app/",
+    //   image: "/image/solemora.png",
+    // },
   ];
   return (
     <div>
