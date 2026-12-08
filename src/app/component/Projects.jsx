@@ -6,6 +6,13 @@ import { ExternalLink } from "lucide-react";
 const Projects = () => {
   const portolio = [
     {
+      id: 6,
+      Title: "Alesto",
+      description: "Agricultural",
+      Link: "https://alestoagroallied.vercel.app/",
+      image: "/image/allegro.png",
+    },
+    {
       id: 5,
       Title: "Solemora",
       description: "An Ecommerce Website",
